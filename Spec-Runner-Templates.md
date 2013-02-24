@@ -23,8 +23,9 @@ The following variables are available for use in your custom template:
  * **sourcesList** : this renders a javascript array containing each of the sources found in the directory specified using the `jsSrcDir` parameter.
  * **specsList** : this renders a javascript array containing each of the specs found in the directory specified using the `jsTestSrcDir` parameter.
  * **allScriptsList** : this renders a javascript array containg all the scripts in the following order: preloads, sources, specs.
- * **sourceDir** : the path to the sources.
- * **specDir** : the path to the specs.
+ * **sourceDir** : the path to the sources when deployed to the jetty server. Should be the same as the `srcDirectoryName` parameter.
+ * **specDir** : the path to the specs when deployed to the jetty server. Should be the same as the `specDirectoryName` parameter.
+ * **customRunnerConfiguration** : this renders the contents of the file specified by the `customRunnerConfiguration` parameter. Use this is you want to provide a way for adding some external customization to you template. It is most likely not that useful though if you are already writing a custom template.
 
 These variables were used in older versions of the plugin and have been kept for backwards compatibility. They should be considered deprecated and will be removed in a later version of the plugin.
 
