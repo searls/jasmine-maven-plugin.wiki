@@ -49,3 +49,9 @@ define("example", function(example) {
   });
 });
 ```
+
+More Examples
+-------------
+We use a couple of example projects for testing the AMD support. You may find it helpful to look at them as well:
+ * [jasmine-webapp-amd-support](https://github.com/searls/jasmine-maven-plugin/tree/master/src/test/resources/examples/jasmine-webapp-amd-support)
+ * [jasmine-webapp-advanced-requirejs](https://github.com/searls/jasmine-maven-plugin/tree/master/src/test/resources/examples/jasmine-webapp-advanced-requirejs)
