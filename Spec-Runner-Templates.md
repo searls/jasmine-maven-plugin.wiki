@@ -16,4 +16,15 @@ The following variables are available for use in your custom template:
  * **reporter** : the name of the jasmine reporter being used. This will be `HtmlReporter` during the `jasmine:bdd` goal and `JsApiReporter` during the `jasmine:test` goal.
  * **sourceEncoding** : the encoding to be used in the runner.
  * **preloadScriptTags** : this renders script tags for each of the scripts specified using the `preloadSources` parameter.
+ * **sourceScriptTags** : this renders script tags for each of the sources found in the directory specified using the `jsSrcDir` parameter.
+ * **specScriptTags** : this renders script tags for each of the specs found in the directory specified using the `jsTestSrcDir` parameter.
+ * **allScriptTags** : this is a convenience variable the renders script tags for the preloads, then the sources, and finally the specs.
+ * **preloadsList** : this renders a javascript array containing each of the scripts specified using the `preloadSources` parameter.
+ * **sourcesList** : this renders a javascript array containing each of the sources found in the directory specified using the `jsSrcDir` parameter.
+ * **specsList** : this renders a javascript array containing each of the specs found in the directory specified using the `jsTestSrcDir` parameter.
+ * **allScriptsList** : this renders a javascript array containg all the scripts in the following order: preloads, sources, specs.
 
+These variables were used in older versions of the plugin and have been kept for backwards compatibility. They will be removed in a later version of the plugin.
+
+ * **sources** : this is a synonym for the **allScriptTags** variable. If you have a template using this variable you should replace it with **allScriptTags**.
+ * *
