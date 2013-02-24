@@ -1,0 +1,1 @@
+The jasmine-maven-plugin uses a simple templating system for generating a Jasmine Spec Runner
