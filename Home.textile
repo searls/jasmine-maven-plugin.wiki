@@ -5,4 +5,6 @@ To get help from the command line, invoke maven like so: <code>mvn jasmine:help 
 More information:
  * [[Contributing to the project]]
  * [[Spec Runner Templates]]
+ * [[AMD Support]]
+
 
