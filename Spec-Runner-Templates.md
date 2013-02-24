@@ -24,7 +24,8 @@ The following variables are available for use in your custom template:
  * **specsList** : this renders a javascript array containing each of the specs found in the directory specified using the `jsTestSrcDir` parameter.
  * **allScriptsList** : this renders a javascript array containg all the scripts in the following order: preloads, sources, specs.
 
-These variables were used in older versions of the plugin and have been kept for backwards compatibility. They will be removed in a later version of the plugin.
+These variables were used in older versions of the plugin and have been kept for backwards compatibility. They should be considered deprecated and will be removed in a later version of the plugin.
 
  * **sources** : this is a synonym for the **allScriptTags** variable. If you have a template using this variable you should replace it with **allScriptTags**.
- * *
+ * **priority** : this is a synonym for the **preloadsList** variable. If you have a template using this variable you should replace it with **preloadsList**.
+ * **requirejsPath** : this will be the full path to the script loader specified using the `scriptLoaderPath` parameter (which is also deprecated). Instead of using this variable you should just include your script loader as a preload source and then use the **preloadScriptTags** variable.
