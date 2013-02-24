@@ -1,3 +1,8 @@
 Welcome to the jasmine-maven-plugin wiki!
 
 To get help from the command line, invoke maven like so: <code>mvn jasmine:help -Ddetail</code>
+
+More information:
+ * [[Contributing to the project]]
+ * [[Spec Runner Templates]]
+
