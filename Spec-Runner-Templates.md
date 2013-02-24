@@ -3,7 +3,17 @@ The jasmine-maven-plugin uses a simple templating system for generating a Jasmin
  * **[REQUIRE_JS](https://github.com/searls/jasmine-maven-plugin/blob/master/src/main/resources/jasmine-templates/RequireJsSpecRunner.htmltemplate)** : this runner provides support for require.js. It expects you to wrap each of your specs in a `define` so that require.js dependencies can be pulled in.
 
 Custom Runner Templates
------------------------
-If the built-in templates do not suit your needs you can write a custom template. You should omit the `specRunnerTemplate` parameter and instead use the `customRunnerTemplate` parameter to specify the location of your template file.
+=======================
+If the built-in templates do not suit your needs you can write a custom template. You simply omit the `specRunnerTemplate` parameter and instead use the `customRunnerTemplate` parameter to specify the location of your template file. The template system is based on [StringTemplate](http://www.stringtemplate.org/) template engine so you may want to familiarize yourself with it. I would recommend starting with one of the built-in templates above and then modifying it to suit your needs rather than writing the template from scratch.
 
- 
+Template Variables
+------------------
+The following variables are available for use in your custom template:
+
+ * **cssDependencies** : includes all the styles needed for the Jasmine HtmlReporter.
+ * **javascriptDependencies** : includes all the javascript for jasmine.
+ * **cssDependencies** : includes all the styles needed for the Jasmine HtmlReporter.
+ * **reporter** : the name of the jasmine reporter being used. This will be `HtmlReporter` during the `jasmine:bdd` goal and `JsApiReporter` during the `jasmine:test` goal.
+ * **sourceEncoding** : the encoding to be used in the runner.
+ * **preloadScriptTags** : this renders script tags for each of the scripts specified using the `preloadSources` parameter.
+
