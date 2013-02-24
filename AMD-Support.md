@@ -62,7 +62,7 @@ Not everyone is going to like wrapping all of their specs in `define` calls.  Th
 
 For instance, say you would prefer to use [testr.js](https://github.com/mattfysh/testr.js) to load your modules into your specs. Here is an example custom runner template that would do just that:
 
-```
+``` html
 <!DOCTYPE html>
 <html>
 <head>
