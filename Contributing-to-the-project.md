@@ -5,13 +5,15 @@ Pull requests are always welcome and appreciated.  We do ask that you follow the
 
 Build Requirements
 ------------------
- * Java 1.5 or higher
+ * Java at least 1.5, at most 7
  * [Maven 3](http://maven.apache.org/download.cgi)
 
 Needed only for cucumber tests:
  * Ruby 1.8 or higher
  * [Ruby Gems] (https://rubygems.org/)
  * [Bundler](http://gembundler.com/)
+ * [PhantomJS](http://phantomjs.org/)
+ * Firefox - a version supported by the Selenium WebDriver (e.g. version 30 - found [here](https://ftp.mozilla.org/pub/mozilla.org/firefox/releases/))
 
 Getting the project on your system
 ----------------------------------
