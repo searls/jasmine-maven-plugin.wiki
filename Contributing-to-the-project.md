@@ -5,15 +5,14 @@ Pull requests are always welcome and appreciated.  We do ask that you follow the
 
 Build Requirements
 ------------------
- * Java at least 1.5, at most 7
+ * Java 8 or newer
  * [Maven 3](http://maven.apache.org/download.cgi)
 
 Needed only for cucumber tests:
  * Ruby 1.8 or higher
  * [Ruby Gems] (https://rubygems.org/)
  * [Bundler](http://gembundler.com/)
- * [PhantomJS](http://phantomjs.org/)
- * Firefox - a version supported by the Selenium WebDriver (e.g. version 30 - found [here](https://ftp.mozilla.org/pub/mozilla.org/firefox/releases/))
+ * [Chrome](https://www.google.com/chrome/)
 
 Getting the project on your system
 ----------------------------------
@@ -24,6 +23,8 @@ Then
 git clone https://github.com/<your_user_id>/jasmine-maven-plugin.git
 cd jasmine-maven-plugin
 ```
+
+
 
 Running a full build with cucumber tests
 ----------------------------------------
